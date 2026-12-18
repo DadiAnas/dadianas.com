@@ -844,5 +844,5 @@ export const skillIcons: Record<string, string> = {
   "pre-commit": "i-simple-icons:precommit"
 };
 
-export const resumeUrl = "/resume.pdf?v=dec-2026";
-export const frenchResumeUrl = "/cv-fr.pdf?v=dec-2026";
+export const resumeUrl = "/resume.pdf?v=1c1daf0";
+export const frenchResumeUrl = "/cv-fr.pdf?v=1c1daf0";
