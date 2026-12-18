@@ -4,5 +4,5 @@
 - Owner/priority: Codex; user-requested.
 - Impact: replace `public/resume.pdf` and `public/cv-fr.pdf`; retain localized links through profile, desktop menus, Spotlight, Launchpad, Safari, and mobile panels; update cache-busting URLs; deployment publishes `dist` via GitHub Pages.
 - Acceptance evidence: both source PDFs copied into the production build, English and French links retain correct labels/targets, build succeeds, deployed URLs return the corresponding PDFs.
-- Status: both supplied PDFs copied byte-for-byte; build succeeds; deployment pending.
-- Next: commit/push; verify deployed English and French PDF responses.
+- Status: complete; both assets match their supplied files byte-for-byte, build and deployment passed, and live PDF routes return the expected lengths (English 165,485 bytes; French 166,653 bytes).
+- Next: none.
