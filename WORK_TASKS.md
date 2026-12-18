@@ -13,5 +13,5 @@
 - Owner/priority: Codex; explicitly requested.
 - Impact: `src/configs/profile.ts` Expertise catalog, consumed by profile/skills search and icon mapping; GitHub Pages build/deploy.
 - Acceptance evidence: commit `aa02019` reaches `origin/main`, production build passes, deployment workflow succeeds.
-- Status: local build passed; commit is one ahead and ready to push.
-- Next: push, wait for deployment, verify published release.
+- Status: complete; the agent commit is on `origin/main`, local production build passed, GitHub Pages build/deploy passed, and the published page references the new production JS bundle.
+- Next: none.
