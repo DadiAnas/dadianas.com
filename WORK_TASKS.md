@@ -1,8 +1,8 @@
 # Active task cursor
 
-- Outcome: Use “Resume” in English and the supplied French CV PDF for French links.
+- Outcome: Publish the latest English and French CV PDFs to the matching site links.
 - Owner/priority: Codex; user-requested.
-- Impact: shared profile PDF URL; desktop menu/top bar, Spotlight, Launchpad, Safari favorites, profile links, and mobile home/iOS panels; public French PDF asset.
-- Acceptance/evidence: English links show Resume and use existing resume.pdf; French links show CV and use cv-fr.pdf; build includes the French PDF and passes.
-- Status: complete; English labels verified in source, French PDF resolves live with HTTP 200 (188,581 bytes), and deployment workflow passed.
-- Next: none.
+- Impact: replace `public/resume.pdf` and `public/cv-fr.pdf`; retain localized links through profile, desktop menus, Spotlight, Launchpad, Safari, and mobile panels; update cache-busting URLs; deployment publishes `dist` via GitHub Pages.
+- Acceptance evidence: both source PDFs copied into the production build, English and French links retain correct labels/targets, build succeeds, deployed URLs return the corresponding PDFs.
+- Status: both supplied PDFs copied byte-for-byte; build succeeds; deployment pending.
+- Next: commit/push; verify deployed English and French PDF responses.

@@ -8,7 +8,7 @@ const websites: WebsitesData = {
         id: "resume",
         title: "Resume",
         img: "img/icons/resume.svg",
-        link: "/resume.pdf?v=original-c939c98-1"
+        link: "/resume.pdf?v=dec-2026"
       },
       {
         id: "github",
