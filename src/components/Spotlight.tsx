@@ -1,5 +1,6 @@
 import React from "react";
 import { apps, launchpadApps } from "~/configs";
+import { frenchResumeUrl } from "~/configs/profile";
 import type { LaunchpadData, AppsData } from "~/types";
 
 const APPS: { [key: string]: (LaunchpadData | AppsData)[] } = {
@@ -169,7 +170,7 @@ export default function Spotlight({
   const setCurrentDetailsWithType = (app: any, type: string) =>
     setCurDetails({
       ...app,
-      ...(app.id === "resume" && french ? { link: "/cv-fr.pdf", title: "CV" } : {}),
+      ...(app.id === "resume" && french ? { link: frenchResumeUrl, title: "CV" } : {}),
       type
     });
 

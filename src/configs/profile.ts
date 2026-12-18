@@ -845,4 +845,4 @@ export const skillIcons: Record<string, string> = {
 };
 
 export const resumeUrl = "/resume.pdf?v=original-c939c98-1";
-export const frenchResumeUrl = "/cv-fr.pdf";
+export const frenchResumeUrl = "/cv-fr.pdf?v=2eeca3e";

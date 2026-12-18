@@ -1,5 +1,6 @@
 import React from "react";
 import { websites } from "~/configs";
+import { frenchResumeUrl } from "~/configs/profile";
 import { checkURL } from "~/utils";
 import type { SiteSectionData, SiteData } from "~/types";
 
@@ -33,7 +34,7 @@ const NavSection = ({ width, section, french }: NavSectionProps) => {
         {section.sites.map((site: SiteData) => (
           <div key={`safari-nav-${site.id}`} className="h-28 flex flex-col">
             <a
-              href={site.id === "resume" && french ? "/cv-fr.pdf" : site.link}
+              href={site.id === "resume" && french ? frenchResumeUrl : site.link}
               target="_blank"
               rel="noopener noreferrer"
               className="size-16 mx-auto rounded-md overflow-hidden bg-white"

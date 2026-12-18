@@ -1,4 +1,5 @@
 import { apps } from "~/configs";
+import { frenchResumeUrl } from "~/configs/profile";
 
 interface LaunchpadProps {
   show: boolean;
@@ -89,7 +90,7 @@ export default function Launchpad({ show, toggleLaunchpad, openApp }: LaunchpadP
             return app.link ? (
               <a
                 key={app.id}
-                href={app.id === "resume" && french ? "/cv-fr.pdf" : app.link}
+                href={app.id === "resume" && french ? frenchResumeUrl : app.link}
                 target={app.link.startsWith("mailto:") ? undefined : "_blank"}
                 rel="noopener noreferrer"
                 onClick={() => toggleLaunchpad(false)}
