@@ -54,7 +54,7 @@ const apps: AppsData[] = [
     titleFr: "CV",
     desktop: false,
     img: "img/icons/resume.svg",
-    link: "/resume.pdf"
+    link: "/cv-en.pdf"
   },
   {
     id: "linkedin",

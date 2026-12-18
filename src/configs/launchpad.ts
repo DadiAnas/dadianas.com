@@ -5,7 +5,7 @@ const launchpadApps: LaunchpadData[] = [
     id: "resume",
     title: "Resume",
     img: "img/icons/resume.svg",
-    link: "/resume.pdf"
+    link: "/cv-en.pdf"
   },
   {
     id: "linkedin",
