@@ -4,5 +4,5 @@
 - Owner/priority: Codex; user-requested.
 - Impact: shared profile PDF URL; desktop menu/top bar, Spotlight, Launchpad, Safari favorites, profile links, and mobile home/iOS panels; public French PDF asset.
 - Acceptance/evidence: English links show Resume and use existing resume.pdf; French links show CV and use cv-fr.pdf; build includes the French PDF and passes.
-- Status: implementation complete; live PDF verified with cache-busting URL after stale 404 on bare path.
-- Next: publish cache-busting link update; verify all language targets.
+- Status: complete; English labels verified in source, French PDF resolves live with HTTP 200 (188,581 bytes), and deployment workflow passed.
+- Next: none.
