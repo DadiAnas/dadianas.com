@@ -6,3 +6,12 @@
 - Acceptance evidence: both source PDFs copied into the production build, English and French links target `/cv-en.pdf` and `/cv-fr.pdf` respectively, build succeeds, deployed URLs return the correct PDFs.
 - Status: complete; the latest PDFs match supplied files byte-for-byte; build, deployment and Pages publish passed; both live URLs return HTTP 200 with matching sizes (English 165,485 bytes; French 166,653 bytes).
 - Next: Cloudflare negative cache must expire or be purged for the bare English URL to return 200 at the edge.
+
+## Latest request
+
+- Outcome: Deploy the agent's latest Expertise skills-category reorganization.
+- Owner/priority: Codex; explicitly requested.
+- Impact: `src/configs/profile.ts` Expertise catalog, consumed by profile/skills search and icon mapping; GitHub Pages build/deploy.
+- Acceptance evidence: commit `aa02019` reaches `origin/main`, production build passes, deployment workflow succeeds.
+- Status: local build passed; commit is one ahead and ready to push.
+- Next: push, wait for deployment, verify published release.
