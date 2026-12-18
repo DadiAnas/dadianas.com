@@ -6,7 +6,7 @@ const websites: WebsitesData = {
     sites: [
       {
         id: "resume",
-        title: "Résumé",
+        title: "Resume",
         img: "img/icons/resume.svg",
         link: "/resume.pdf?v=original-c939c98-1"
       },

@@ -3,7 +3,7 @@ import type { LaunchpadData } from "~/types";
 const launchpadApps: LaunchpadData[] = [
   {
     id: "resume",
-    title: "Résumé",
+    title: "Resume",
     img: "img/icons/resume.svg",
     link: "/resume.pdf?v=original-c939c98-1"
   },

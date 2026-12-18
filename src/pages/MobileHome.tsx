@@ -9,6 +9,7 @@ import {
   expertise,
   groupIcons,
   resumeUrl,
+  frenchResumeUrl,
   skillIcons,
   type ExperienceTopic,
   type ProfileTab
@@ -231,7 +232,7 @@ export default function MobileHome() {
               <p>
                 {french
                   ? "Recherchez une technologie utilisée dans mon parcours."
-                  : "Find technologies and tools used across the roles in my résumé."}
+                  : "Find technologies and tools used across the roles in my resume."}
               </p>
             </div>
             <form
@@ -372,11 +373,15 @@ export default function MobileHome() {
                 </span>
                 <span>Expertise</span>
               </button>
-              <a href={resumeUrl} target="_blank" rel="noopener noreferrer">
+              <a
+                href={french ? frenchResumeUrl : resumeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <span className="ios-app-icon">
                   <img src="img/icons/resume.svg" alt="" />
                 </span>
-                <span>Résumé</span>
+                <span>Resume</span>
               </a>
               <button type="button" onClick={() => openProfile("education")}>
                 <span className="ios-app-icon">
@@ -533,10 +538,10 @@ export default function MobileHome() {
           <img src="img/icons/contact-mail.svg" alt="" />
         </a>
         <a
-          href={resumeUrl}
+          href={french ? frenchResumeUrl : resumeUrl}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={french ? "Ouvrir le CV" : "Open résumé"}
+          aria-label={french ? "Ouvrir le CV" : "Open resume"}
         >
           <img src="img/icons/resume.svg" alt="" />
         </a>
@@ -596,7 +601,11 @@ export default function MobileHome() {
                 )[profileView.tab]
               }
             </strong>
-            <a href={resumeUrl} target="_blank" rel="noopener noreferrer">
+            <a
+              href={french ? frenchResumeUrl : resumeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               CV
             </a>
           </nav>

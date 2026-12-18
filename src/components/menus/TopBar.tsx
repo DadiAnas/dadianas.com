@@ -3,7 +3,7 @@ import { format } from "date-fns";
 import { enUS, fr } from "date-fns/locale";
 import { isFullScreen } from "~/utils";
 import { music } from "~/configs";
-import { resumeUrl } from "~/configs/profile";
+import { resumeUrl, frenchResumeUrl } from "~/configs/profile";
 import type { MacActions } from "~/types";
 
 interface TopBarItemProps {
@@ -214,11 +214,11 @@ const TopBar = (props: TopBarProps) => {
         </TopBarItem>
         <a
           className="mac-menu-link"
-          href={resumeUrl}
+          href={french ? frenchResumeUrl : resumeUrl}
           target="_blank"
           rel="noopener noreferrer"
         >
-          {french ? "CV" : "Résumé"}
+          {french ? "CV" : "Resume"}
         </a>
         <a className="mac-menu-link" href="mailto:dadi.anas@hotmail.fr">
           Contact

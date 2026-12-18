@@ -89,7 +89,7 @@ export default function Launchpad({ show, toggleLaunchpad, openApp }: LaunchpadP
             return app.link ? (
               <a
                 key={app.id}
-                href={app.link}
+                href={app.id === "resume" && french ? "/cv-fr.pdf" : app.link}
                 target={app.link.startsWith("mailto:") ? undefined : "_blank"}
                 rel="noopener noreferrer"
                 onClick={() => toggleLaunchpad(false)}

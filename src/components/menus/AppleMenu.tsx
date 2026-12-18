@@ -1,5 +1,5 @@
 import React from "react";
-import { resumeUrl } from "~/configs/profile";
+import { resumeUrl, frenchResumeUrl } from "~/configs/profile";
 
 interface AppleMenuProps {
   french: boolean;
@@ -60,13 +60,13 @@ export default function AppleMenu({
         </button>
         <a
           role="menuitem"
-          href={resumeUrl}
+          href={french ? frenchResumeUrl : resumeUrl}
           target="_blank"
           rel="noopener noreferrer"
           onClick={toggleAppleMenu}
         >
           <span className="i-lucide:file-text" aria-hidden="true" />{" "}
-          {french ? "CV" : "Résumé"}
+          {french ? "CV" : "Resume"}
         </a>
       </div>
       <div className="mac-apple-menu-group">

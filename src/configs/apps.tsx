@@ -50,7 +50,7 @@ const apps: AppsData[] = [
   },
   {
     id: "resume",
-    title: "Résumé",
+    title: "Resume",
     titleFr: "CV",
     desktop: false,
     img: "img/icons/resume.svg",

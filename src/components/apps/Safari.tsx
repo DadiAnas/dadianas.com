@@ -18,9 +18,10 @@ interface NavProps {
 
 interface NavSectionProps extends NavProps {
   section: SiteSectionData;
+  french: boolean;
 }
 
-const NavSection = ({ width, section }: NavSectionProps) => {
+const NavSection = ({ width, section, french }: NavSectionProps) => {
   const grid = width < 640 ? "grid-cols-4" : "grid-cols-9";
 
   return (
@@ -32,7 +33,7 @@ const NavSection = ({ width, section }: NavSectionProps) => {
         {section.sites.map((site: SiteData) => (
           <div key={`safari-nav-${site.id}`} className="h-28 flex flex-col">
             <a
-              href={site.link}
+              href={site.id === "resume" && french ? "/cv-fr.pdf" : site.link}
               target="_blank"
               rel="noopener noreferrer"
               className="size-16 mx-auto rounded-md overflow-hidden bg-white"
@@ -46,7 +47,7 @@ const NavSection = ({ width, section }: NavSectionProps) => {
               )}
             </a>
             <span m="t-2 x-auto" text-sm>
-              {site.title}
+              {site.id === "resume" && french ? "CV" : site.title}
             </span>
           </div>
         ))}
@@ -56,14 +57,17 @@ const NavSection = ({ width, section }: NavSectionProps) => {
 };
 
 const NavPage = ({ width }: NavProps) => {
+  const french = useStore((state) => state.french);
   return (
     <div className="w-full safari-content overflow-y-scroll text-c-black">
       <div className="w-full min-h-full pt-8 bg-c-100/80 backdrop-blur-2xl">
         {/* Favorites */}
-        <NavSection section={websites.favorites} width={width} />
+        <NavSection section={websites.favorites} width={width} french={french} />
 
         <p className="mx-auto max-w-screen-md px-6 pt-4 text-sm text-c-500">
-          Explore my résumé and professional profiles.
+          {french
+            ? "Découvrez mon CV et mes profils professionnels."
+            : "Explore my resume and professional profiles."}
         </p>
       </div>
     </div>

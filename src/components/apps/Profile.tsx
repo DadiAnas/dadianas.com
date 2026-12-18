@@ -5,6 +5,7 @@ import {
   groupIcons,
   skillIcons,
   resumeUrl,
+  frenchResumeUrl,
   type ExperienceTopic,
   type ProfileTab
 } from "~/configs/profile";
@@ -15,11 +16,11 @@ const copy = {
     explore: "EXPLORE",
     profileSections: "Profile sections",
     openToNewOpportunities: "Open to new opportunities",
-    viewFullResume: "View full résumé ↗",
-    resume: "Résumé",
+    viewFullResume: "View full resume ↗",
+    resume: "Resume",
     devsecopsSreCloudArchitecture: "DEVSECOPS · SRE · CLOUD ARCHITECTURE",
     exploreMyExperience: "Explore my experience",
-    viewResume: "View résumé",
+    viewResume: "View resume",
     portraitOfAnasDadi: "Portrait of Anas Dadi",
     currentlyAtBnpParibas: "Currently at BNP Paribas",
     findYourWay: "FIND YOUR WAY",
@@ -45,11 +46,11 @@ const copy = {
     noMatchingRolesTryAnother: "No matching roles. Try another topic or search term.",
     forTheCompleteResponsibilitiesAnd:
       "For the complete responsibilities and technology list,",
-    viewThePdfResume: "view the PDF résumé ↗",
+    viewThePdfResume: "view the PDF resume ↗",
     toolkit: "TOOLKIT",
     expertise: "Expertise",
     technologiesAndPracticesAcrossMy:
-      "Technologies and practices across my work, drawn from my résumé.",
+      "Technologies and practices across my work, drawn from my resume.",
     searchTechnologies: "Search technologies",
     findATechnologyOrDomain: "Find a technology or domain",
     noMatchingTechnologies: "No matching technologies.",
@@ -73,7 +74,7 @@ const copy = {
       "Based in Paris. Open to hybrid or fully remote roles, permanent positions and freelance engagements via umbrella employment.",
     email: "Email",
     phone: "Phone",
-    viewTheFullResume: "View the full résumé"
+    viewTheFullResume: "View the full resume"
   },
   fr: {
     explore: "EXPLORER",
@@ -344,7 +345,11 @@ export default function Profile({
         </nav>
         <div className="profile-sidebar-bottom">
           <span className="profile-availability-dot" /> {text.openToNewOpportunities}
-          <a href={resumeUrl} target="_blank" rel="noopener noreferrer">
+          <a
+            href={french ? frenchResumeUrl : resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {text.viewFullResume}
           </a>
         </div>
@@ -368,7 +373,11 @@ export default function Profile({
             >
               {french ? "EN" : "FR"}
             </button>
-            <a href={resumeUrl} target="_blank" rel="noopener noreferrer">
+            <a
+              href={french ? frenchResumeUrl : resumeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               {text.resume} <span aria-hidden="true">↗</span>
             </a>
           </div>
@@ -396,7 +405,11 @@ export default function Profile({
                     <button type="button" onClick={() => openExperience()}>
                       {text.exploreMyExperience} <span aria-hidden="true">→</span>
                     </button>
-                    <a href={resumeUrl} target="_blank" rel="noopener noreferrer">
+                    <a
+                      href={french ? frenchResumeUrl : resumeUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
                       {text.viewResume}
                     </a>
                   </div>
@@ -455,7 +468,7 @@ export default function Profile({
                         <span>
                           {french
                             ? "Aucun outil trouvé dans le CV."
-                            : "No matching tool in the résumé."}
+                            : "No matching tool in the resume."}
                         </span>
                       )}
                     </div>
@@ -500,7 +513,7 @@ export default function Profile({
               <section className="profile-section profile-visual-skills">
                 <div className="profile-section-heading">
                   <span>
-                    {french ? "ISSU DE MON CV VISUEL" : "FROM MY VISUAL RÉSUMÉ"}
+                    {french ? "ISSU DE MON CV VISUEL" : "FROM MY VISUAL RESUME"}
                   </span>
                   <h2>
                     {french
@@ -663,7 +676,11 @@ export default function Profile({
               </div>
               <p className="profile-footnote">
                 {text.forTheCompleteResponsibilitiesAnd}{" "}
-                <a href={resumeUrl} target="_blank" rel="noopener noreferrer">
+                <a
+                  href={french ? frenchResumeUrl : resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   {text.viewThePdfResume}
                 </a>
                 .
@@ -832,7 +849,7 @@ export default function Profile({
               </div>
               <a
                 className="profile-contact-resume"
-                href={resumeUrl}
+                href={french ? frenchResumeUrl : resumeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
               >

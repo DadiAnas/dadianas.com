@@ -169,6 +169,7 @@ export default function Spotlight({
   const setCurrentDetailsWithType = (app: any, type: string) =>
     setCurDetails({
       ...app,
+      ...(app.id === "resume" && french ? { link: "/cv-fr.pdf", title: "CV" } : {}),
       type
     });
 

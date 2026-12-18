@@ -1,7 +1,7 @@
 import { format } from "date-fns";
 import { enUS, fr } from "date-fns/locale";
 import { motion, useReducedMotion } from "framer-motion";
-import { resumeUrl, type ProfileTab } from "~/configs/profile";
+import { resumeUrl, frenchResumeUrl, type ProfileTab } from "~/configs/profile";
 import { music } from "~/configs";
 
 interface IOSPanelProps {
@@ -202,10 +202,10 @@ export function IOSControlCenter({
           <span className="i-lucide:mail" aria-hidden="true" />
         </button>
         <a
-          href={resumeUrl}
+          href={french ? frenchResumeUrl : resumeUrl}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={french ? "Ouvrir le CV" : "Open résumé"}
+          aria-label={french ? "Ouvrir le CV" : "Open resume"}
           onClick={close}
         >
           <span className="i-lucide:file-text" aria-hidden="true" />
@@ -301,15 +301,15 @@ export function IOSNotifications({
         </button>
         <a
           className="ios-notification-card"
-          href={resumeUrl}
+          href={french ? frenchResumeUrl : resumeUrl}
           target="_blank"
           rel="noopener noreferrer"
           onClick={close}
         >
           <img src="img/icons/resume.svg" alt="" />
           <span>
-            <small>{french ? "CV" : "RÉSUMÉ"}</small>
-            <strong>{french ? "Mon CV complet" : "The full résumé"}</strong>
+            <small>{french ? "CV" : "RESUME"}</small>
+            <strong>{french ? "Mon CV complet" : "The full resume"}</strong>
             <em>{french ? "Consulter le PDF" : "Open the PDF"}</em>
           </span>
         </a>
